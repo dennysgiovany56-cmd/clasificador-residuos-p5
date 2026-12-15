@@ -1,0 +1,6 @@
+﻿caso,valor_teorico,software
+Ternas posibles |R³|,4³ = 64,64
+Ternas sin repetición,"P(4,3) = 24",24
+Ternas con mayoría de clase,3·(3·3 + 1) = 30,30
+Acierto de la primera lectura (%),69.0,68.9
+Acierto del voto mayoritario (%),77.1,77.0

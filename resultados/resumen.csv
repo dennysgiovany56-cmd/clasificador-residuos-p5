@@ -1,0 +1,9 @@
+﻿escenario,metodo,media_%,desv_est_%,min_%,max_%
+util,Primera,69.20,1.39,65.78,71.78
+util,Mayoría,76.92,1.03,74.56,78.67
+util,Suma,92.94,0.84,91.67,94.78
+util,Red,96.44,0.65,95.11,98.00
+sin_relacion,Primera,68.92,1.44,65.78,71.56
+sin_relacion,Mayoría,76.98,1.59,73.67,80.11
+sin_relacion,Suma,83.91,1.24,81.56,86.67
+sin_relacion,Red,82.44,1.36,79.89,86.00

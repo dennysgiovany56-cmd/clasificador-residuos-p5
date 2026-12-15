@@ -1,0 +1,2 @@
+util: red 96.44 ± 0.65 %, mayoría 76.92 ± 1.03 %, diferencia media +19.51 pp (DE 0.97); t pareada t(29) = 110.22, p = 1.35e-39; Wilcoxon W = 0.0, p = 1.73e-06
+sin_relacion: red 82.44 ± 1.36 %, mayoría 76.98 ± 1.59 %, diferencia media +5.47 pp (DE 0.74); t pareada t(29) = 40.27, p = 5.25e-27; Wilcoxon W = 0.0, p = 1.72e-06
