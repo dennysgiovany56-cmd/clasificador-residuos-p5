@@ -1,6 +1,6 @@
 # Clasificación de plástico, papel y metal combinando tres lecturas por pieza
 
-**Proyecto 5 · Estructuras Discretas I (070234)** · Escuela Profesional de Ingeniería de Software y Sistemas · Universidad Nacional de Juliaca · Docente: Dr. Fidel Huanco Ramos · Semestre 2026-2
+**Proyecto 5 · Estructuras Discretas I (070234)** · Escuela Profesional de Ingeniería Mecatrónica · Universidad Nacional de Juliaca · Docente: Dr. Fidel Huanco Ramos · Semestre 2026-2
 
 Autores: Rubén Laime Condori, Helard Noe Huancollo Huancollo, Dennis Giovani Uturunco Ccori y Ecler Gutierrez Quispe.
 
