@@ -1,0 +1,13 @@
+﻿escenario,metodo,clase,exactitud_%
+util,Red,Plástico,96.0
+util,Red,Papel,97.0
+util,Red,Metal,96.67
+util,Mayoría,Plástico,75.0
+util,Mayoría,Papel,82.33
+util,Mayoría,Metal,78.0
+sin_relacion,Red,Plástico,75.0
+sin_relacion,Red,Papel,84.0
+sin_relacion,Red,Metal,86.0
+sin_relacion,Mayoría,Plástico,71.0
+sin_relacion,Mayoría,Papel,75.67
+sin_relacion,Mayoría,Metal,82.33

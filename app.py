@@ -63,7 +63,7 @@ class App:
         top.pack(fill="x")
         tk.Label(top, text="Clasificación de plástico, papel y metal", font=("Arial", 20, "bold"),
                  fg="white", bg=NAVY).pack(side="left", padx=16, pady=12)
-        tk.Label(top, text="Proyecto 5 · Estructuras Discretas I", font=("Arial", 12),
+        tk.Label(top, text="Grupo 5 · Ingeniería Mecatrónica · UNAJ", font=("Arial", 12),
                  fg=NARANJA, bg=NAVY).pack(side="right", padx=16)
 
         ctrl = tk.Frame(self.root, bg="white")

@@ -1,0 +1,13 @@
+﻿escenario,metodo,clase_real,Plástico,Papel,Metal,Rechazo
+util,Red,Plástico,288,3,6,3
+util,Red,Papel,5,291,4,0
+util,Red,Metal,7,2,290,1
+util,Mayoría,Plástico,225,10,11,54
+util,Mayoría,Papel,15,247,8,30
+util,Mayoría,Metal,12,8,234,46
+sin_relacion,Red,Plástico,225,23,34,18
+sin_relacion,Red,Papel,15,252,21,12
+sin_relacion,Red,Metal,9,19,258,14
+sin_relacion,Mayoría,Plástico,213,14,20,53
+sin_relacion,Mayoría,Papel,9,227,13,51
+sin_relacion,Mayoría,Metal,7,8,247,38

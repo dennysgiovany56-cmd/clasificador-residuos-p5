@@ -1,4 +1,4 @@
-# Clasificación de plástico, papel y metal combinando tres lecturas por pieza
+# Clasificación de plástico, papel y metal con YOLOv8 y aprendizaje automático
 
 **Proyecto 5 · Estructuras Discretas I (070234)** · Escuela Profesional de Ingeniería Mecatrónica · Universidad Nacional de Juliaca · Docente: Dr. Fidel Huanco Ramos · Semestre 2026-2
 
@@ -49,6 +49,9 @@ Detalle en `resultados/`.
 pip install -r requirements.txt
 python -m pytest tests          # pruebas
 python experimentos.py          # 30 repeticiones; escribe resultados/
+python sensibilidad.py          # exactitud según la calidad del detector (p de 0,55 a 0,95)
+python analisis_modelo.py       # matriz de confusión y curva de pérdida de la red
+python generar_dataset.py       # dataset completo (54 000 piezas) en datos/ (CSV y XLSX)
 python app.py                   # demostración con registro en registro/historial.csv
 ```
 
